@@ -5,7 +5,7 @@ copy, so you can browse it with Explorer or point other tools at it.
 
 | | |
 |---|---|
-| **Version** | 2026.10.0 |
+| **Version** | 2027.1.1 |
 | **Download** | [.NET 10](https://download.ericzimmermanstools.com/net/VSCMount.zip) |
 | **All tools** | [ericzimmerman.github.io](https://ericzimmerman.github.io) or [Get-ZimmermanTools](https://download.ericzimmermanstools.com/Get-ZimmermanTools.zip), which downloads them all and keeps them current |
 | **Changes** | [ChangeLog](https://ericzimmerman.github.io/changelog/) |
@@ -61,6 +61,10 @@ copy of C:, such as `vss001-20261017T170000.1234560` (the number of the shadow c
 |---|---|
 | `0` | Success, also when the drive has no shadow copies |
 | `1` | The tool failed: missing or invalid arguments, not Windows, no administrator rights, a drive that isn't ready, a mount folder that can't be used, a WMI error, or a shadow copy that failed to mount |
+
+## What's new in 2027.1
+
+- Updated libraries.
 
 ## What's new in 2026.10
 
